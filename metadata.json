@@ -1,0 +1,6 @@
+{
+  "name": "Stock Management System",
+  "description": "Full-stack Stock Management System (SMS) for StockHub Ltd (Kigali, Rwanda) to track products, warehouses, and stock transactions under National Practical Assessment specifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "password123"
+    },
+    {
+      "username": "manager",
+      "password": "kigali2026"
+    },
+    {
+      "username": "temp_test_user_1780062487091",
+      "password": "password123"
+    },
+    {
+      "username": "http_test_user_1780062501755",
+      "password": "password123"
+    }
+  ],
+  "products": [
+    {
+      "productCode": "PROD001",
+      "productName": "Refined Sugar 50kg",
+      "category": "Food Staples",
+      "quantityInStock": 120,
+      "unitPrice": 45000,
+      "supplierName": "Kigali Wholesalers Ltd",
+      "dateReceived": "2026-05-15"
+    },
+    {
+      "productCode": "PROD002",
+      "productName": "Cooking Oil 20L",
+      "category": "Cooking Essentials",
+      "quantityInStock": 85,
+      "unitPrice": 38000,
+      "supplierName": "East Africa Builders & Suppliers",
+      "dateReceived": "2026-05-20"
+    }
+  ],
+  "warehouses": [
+    {
+      "warehouseCode": "WH001",
+      "warehouseName": "Gikondo Central Warehouse",
+      "warehouseLocation": "Gikondo, Kigali"
+    },
+    {
+      "warehouseCode": "WH002",
+      "warehouseName": "Nyabugogo Retail Depot",
+      "warehouseLocation": "Nyabugogo, Kigali"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TX-1001",
+      "productCode": "PROD001",
+      "warehouseCode": "WH001",
+      "transactionDate": "2026-05-25",
+      "quantityMoved": 50,
+      "transactionType": "IN"
+    },
+    {
+      "id": "TX-1002",
+      "productCode": "PROD001",
+      "warehouseCode": "WH001",
+      "transactionDate": "2026-05-27",
+      "quantityMoved": 10,
+      "transactionType": "OUT"
+    }
+  ]
+}
